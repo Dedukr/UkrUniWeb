@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Персональна веб-сторінка студента з інформацією про навчання, хобі та контактами">
+    <meta name="author" content="Руслан Коноз">
+    <title>Персональна сторінка Руслана Коноза</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <header id="main-header" class="page-header">
+        <h1>Руслан Коноз</h1>
+        <p class="header-description">Студент 3 курсу, модуль "Клієнтські технології Web-програмування"</p>
+        <img src="../Lab1/assets/img/avatar.png" alt="Фото автора сторінки" title="Руслан Коноз" id="author-photo"
+            class="author-photo" fetchpriority="high" width="150" height="150">
+    </header>
+
+    <nav id="main-navigation" class="main-nav" aria-label="Головна навігація">
+        <ul class="nav-list">
+            <li class="nav-item">
+                <a href="#about-me" class="nav-link">Про мене</a>
+            </li>
+            <li class="nav-item">
+                <a href="#hobbies" class="nav-link">Хобі</a>
+            </li>
+            <li class="nav-item">
+                <a href="#contacts" class="nav-link">Контакти</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main id="main-content" class="main-content">
+        <article id="about-me" class="about-article">
+            <h2>Про мене</h2>
+            <section class="education-section">
+                <h3>Навчання</h3>
+                <p>
+                    Я навчаюся на третьому курсі університету за модулем "Клієнтські технології Web-програмування".
+                    Вивчаю сучасні технології веб-розробки, включаючи HTML5, CSS3, JavaScript
+                    та різні фреймворки. Особливо цікавлюся фронтенд-розробкою та створенням
+                    інтерактивних користувацьких інтерфейсів.
+                </p>
+            </section>
+            <section class="activity-section">
+                <h3>Діяльність</h3>
+                <p>
+                    Активно займаюся практичними проектами, вивчаю нові інструменти та технології.
+                    Брав участь у різних навчальних проектах, де застосовував отримані знання
+                    на практиці. Планую розвиватися у напрямку повноцінної веб-розробки.
+                </p>
+            </section>
+            <section class="interests-section">
+                <h3>Інтереси</h3>
+                <p>
+                    Крім веб-розробки, цікавлюся дизайном, фотографією та подорожами.
+                    Вважаю, що різноманітність інтересів допомагає розвивати креативне мислення
+                    та знаходити нестандартні рішення у роботі.
+                </p>
+            </section>
+        </article>
+
+        <section id="hobbies" class="hobbies-section">
+            <h2>Мої хобі</h2>
+            <article class="hobby-item">
+                <h3>Програмування</h3>
+                <p>
+                    У вільний час люблю експериментувати з новими технологіями,
+                    створювати невеликі проекти та вивчати open-source бібліотеки.
+                </p>
+            </article>
+            <article class="hobby-item">
+                <h3>Фотографія</h3>
+                <p>
+                    Захоплююся пейзажною та портретною фотографією.
+                    Фотографія допомагає бачити світ з іншого ракурсу та розвивати
+                    художній смак.
+                </p>
+                <img src="assets/trip.jpg" alt="Фотографія з подорожі" title="Пейзажна фотографія" class="hobby-image"
+                    loading="lazy" width="300" height="400">
+            </article>
+            <article class="hobby-item">
+                <h3>Читання</h3>
+                <p>
+                    Люблю читати технічну літературу, наукову фантастику та біографії
+                    відомих програмістів. Книги допомагають розширювати кругозір та
+                    отримувати нові знання.
+                </p>
+            </article>
+        </section>
+
+        <section id="favorites" class="favorites-section">
+            <h2>Улюблені книги та фільми</h2>
+            <article class="favorites-content">
+                <h3>Книги</h3>
+                <ul class="favorites-list">
+                    <li>"Clean Code" - Роберт Мартін</li>
+                    <li>"You Don't Know JS" - Кайл Сімпсон</li>
+                    <li>"The Pragmatic Programmer" - Ендрю Хант</li>
+                </ul>
+            </article>
+            <article class="favorites-content">
+                <h3>Фільми</h3>
+                <ul class="favorites-list">
+                    <li>"Соціальна мережа"</li>
+                    <li>"Імітаційна гра"</li>
+                    <li>"Хакери"</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="travel-dream" class="travel-section">
+            <h2>Моя мрія подорожі</h2>
+            <p>
+                Мрію відвідати Японію та побачити поєднання традиційної культури
+                з сучасними технологіями. Також хотілося б побувати в Сіліконовій долині,
+                де народилися багато технологічних інновацій.
+            </p>
+            <img src="assets/japan.jpg" alt="Мрія подорожі до Японії" title="Токіо, Японія" class="travel-image"
+                loading="lazy" width="400" height="300">
+        </section>
+
+        <section id="forms-section" class="forms-section">
+            <h2>Форми авторизації та реєстрації</h2>
+
+            <article class="form-card">
+                <h3>Авторизація</h3>
+                <form id="loginForm" class="auth-form" method="post" action="#">
+                    <div class="form-group">
+                        <label for="login-email">Email <span class="required">*</span></label>
+                        <input type="email" id="login-email" name="email" required placeholder="example@email.com"
+                            autocomplete="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Пароль <span class="required">*</span></label>
+                        <input type="password" id="login-password" name="password" required placeholder="Введіть пароль"
+                            autocomplete="current-password">
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <label for="remember-me">
+                            <input type="checkbox" id="remember-me" name="remember-me">
+                            Запам'ятати мене
+                        </label>
+                    </div>
+                    <div class="form-group radio-group">
+                        <label>Тип сесії:</label>
+                        <label><input type="radio" name="session-type" value="short" checked> Коротка</label>
+                        <label><input type="radio" name="session-type" value="long"> Довга</label>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Увійти</button>
+                        <button type="reset" class="btn btn-secondary">Очистити</button>
+                    </div>
+                </form>
+            </article>
+
+            <article class="form-card">
+                <h3>Реєстрація</h3>
+                <form id="registrationForm" class="registration-form" method="post" action="#">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="reg-name">Ім'я <span class="required">*</span></label>
+                            <input type="text" id="reg-name" name="name" required placeholder="Ваше ім'я"
+                                autocomplete="given-name">
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-surname">Прізвище <span class="required">*</span></label>
+                            <input type="text" id="reg-surname" name="surname" required placeholder="Ваше прізвище"
+                                autocomplete="family-name">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-email">Email <span class="required">*</span></label>
+                        <input type="email" id="reg-email" name="email" required placeholder="example@email.com"
+                            autocomplete="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-phone">Телефон</label>
+                        <input type="tel" id="reg-phone" name="phone" placeholder="+38 (050) 123-45-67"
+                            autocomplete="tel">
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-password">Пароль <span class="required">*</span></label>
+                        <input type="password" id="reg-password" name="password" required
+                            placeholder="Мінімум 8 символів" autocomplete="new-password">
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-password-confirm">Підтвердження пароля <span class="required">*</span></label>
+                        <input type="password" id="reg-password-confirm" name="password-confirm" required
+                            placeholder="Повторіть пароль" autocomplete="new-password">
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-birthdate">Дата народження <span class="required">*</span></label>
+                        <input type="date" id="reg-birthdate" name="birthdate" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="reg-course">Курс <span class="required">*</span></label>
+                            <select id="reg-course" name="course" required>
+                                <option value="">Оберіть курс</option>
+                                <option value="1">1 курс</option>
+                                <option value="2">2 курс</option>
+                                <option value="3">3 курс</option>
+                                <option value="4">4 курс</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-specialty">Спеціальність <span class="required">*</span></label>
+                            <select id="reg-specialty" name="specialty" required>
+                                <option value="">Оберіть спеціальність</option>
+                                <option value="web">Веб-розробка</option>
+                                <option value="mobile">Мобільна розробка</option>
+                                <option value="ai">Штучний інтелект</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-interests">Інтереси</label>
+                        <textarea id="reg-interests" name="interests" rows="4"
+                            placeholder="Розкажіть про свої інтереси (максимум 500 символів)"
+                            maxlength="500"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-experience">Досвід програмування</label>
+                        <select id="reg-experience" name="experience">
+                            <option value="">Оберіть варіант</option>
+                            <option value="none">Немає досвіду</option>
+                            <option value="beginner">Початківець (до 1 року)</option>
+                            <option value="intermediate">Середній (1-3 роки)</option>
+                            <option value="advanced">Досвідчений (3+ роки)</option>
+                        </select>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <label>Мови програмування:</label>
+                        <label><input type="checkbox" name="languages" value="javascript"> JavaScript</label>
+                        <label><input type="checkbox" name="languages" value="python"> Python</label>
+                        <label><input type="checkbox" name="languages" value="java"> Java</label>
+                        <label><input type="checkbox" name="languages" value="cpp"> C++</label>
+                    </div>
+                    <div class="form-group radio-group">
+                        <label>Рівень знань <span class="required">*</span>:</label>
+                        <label><input type="radio" name="level" value="beginner"> Початківець</label>
+                        <label><input type="radio" name="level" value="intermediate"> Середній</label>
+                        <label><input type="radio" name="level" value="advanced"> Просунутий</label>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-website">Особистий веб-сайт</label>
+                        <input type="url" id="reg-website" name="website" placeholder="https://example.com"
+                            autocomplete="url">
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <label for="reg-newsletter">
+                            <input type="checkbox" id="reg-newsletter" name="newsletter">
+                            Підписатися на розсилку
+                        </label>
+                        <label for="reg-terms">
+                            <input type="checkbox" id="reg-terms" name="terms" required>
+                            Я погоджуюся з умовами використання <span class="required">*</span>
+                        </label>
+                    </div>
+                    <input type="hidden" name="registration-date" value="">
+                    <input type="hidden" name="user-agent" value="">
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Зареєструватися</button>
+                        <button type="reset" class="btn btn-secondary">Очистити</button>
+                    </div>
+                </form>
+            </article>
+        </section>
+    </main>
+
+    <aside id="sidebar" class="sidebar" aria-label="Додаткова інформація">
+        <section class="sidebar-section">
+            <h2>Цікаві факти</h2>
+            <ul class="facts-list">
+                <li>Почав програмувати у 16 років</li>
+                <li>Володію трьома мовами програмування</li>
+                <li>Активно використовую Git для версійності коду</li>
+            </ul>
+        </section>
+        <section class="sidebar-section">
+            <h2>Цитата</h2>
+            <blockquote class="quote" cite="https://www.goodreads.com/quotes">
+                <p>"Програмування - це мистецтво вирішення проблем за допомогою коду."</p>
+            </blockquote>
+        </section>
+        <section class="sidebar-section">
+            <h2>Соціальні мережі</h2>
+            <ul class="social-links">
+                <li>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link"
+                        aria-label="GitHub профіль">GitHub</a>
+                </li>
+                <li>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link"
+                        aria-label="LinkedIn профіль">LinkedIn</a>
+                </li>
+                <li>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link"
+                        aria-label="Instagram профіль">Instagram</a>
+                </li>
+            </ul>
+        </section>
+    </aside>
+
+    <footer id="main-footer" class="page-footer">
+        <section id="contacts" class="footer-content">
+            <h2 class="visually-hidden">Контактна інформація</h2>
+            <address class="contact-info">
+                <p class="contact-item">
+                    <strong>Email:</strong>
+                    <a href="mailto:student@example.com" class="contact-link">student@example.com</a>
+                </p>
+                <p class="contact-item">
+                    <strong>Телефон:</strong>
+                    <a href="tel:+380501234567" class="contact-link">+38 (050) 123-45-67</a>
+                </p>
+            </address>
+            <p class="copyright">
+                &copy; <time datetime="2024">2024</time> Руслан Коноз. Всі права захищені.
+            </p>
+            <p class="creation-date">
+                Сторінка створена: <time datetime="2024-12-19">19 грудня 2024</time>
+            </p>
+        </section>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
